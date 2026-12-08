@@ -1,0 +1,27 @@
+# Build directories
+/build/
+/build-*/
+/llama-build/
+/CMakeUserPresets.json
+
+# Model weights & caches (keep upstream llama.cpp tokenizer test fixtures)
+*.gguf
+!llama.cpp/models/ggml-vocab-*.gguf
+/*.bin
+/*.safetensors
+/.cache/
+
+# IDE / editor files
+/.vscode/
+/.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs & temporary outputs
+/*.log
+/*.tmp

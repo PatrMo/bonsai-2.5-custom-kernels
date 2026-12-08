@@ -1,0 +1,22 @@
+# Third-Party Notices & Upstream Attribution
+
+This repository builds upon and includes modified source code from **PrismML's fork of `llama.cpp`**.
+
+## Upstream Base
+
+- **Repository:** https://github.com/PrismML-Eng/llama.cpp
+- **Branch / Tag:** `prism` / `prism-b12303-ba8becb`
+- **Base Commit:** `ba8becbe8`
+- **Upstream License:** MIT License — Copyright (c) 2023-2026 The ggml authors (see `llama.cpp/LICENSE`)
+
+## Additional Third-Party Licenses Included in `llama.cpp/`
+
+All upstream license files are preserved unmodified under `llama.cpp/`:
+
+- `llama.cpp/LICENSE` — MIT License (The ggml authors)
+- `llama.cpp/licenses/LICENSE-jsonhpp` — MIT License (nlohmann/json)
+- `llama.cpp/licenses/yukon-cudafast` — MIT License (Copyright (c) 2026 GumbiiDigital)
+
+## Modifications in This Repository
+
+The exact delta applied on top of `PrismML-Eng/llama.cpp` @ `ba8becbe8` (14 files under `llama.cpp/ggml/src/ggml-cuda/`) is preserved in [`patches/pascal-sm61-ptq1_0.patch`](patches/pascal-sm61-ptq1_0.patch) and licensed under the MIT License (see [`LICENSE`](LICENSE)).
